@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Dataiku Analytical Engineer
+# Hi there! 👋 I'm Data Analytical Engineer
 
 ### Dataiku Data Engineer | Python | SQL | Snowflake | dbt | PySpark
 
