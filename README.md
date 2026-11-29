@@ -84,19 +84,19 @@ Currently expanding my expertise in modern cloud data engineering with **Snowfla
 
 ## 🚀 Projects
 
-### 1. Freelancer & Trainer
-#### Technologies : Python, SQL, Pandas, PySpark
+### 1. End-to-End Hybrid Cloud Data Analytical Engineering (S3, Snowflake, dbt, Airflow)
+#### Senior Software Engineer | Self Employee | July 2025 - Working | Snowflake, DBT, AWS S3, PySpark, Airflow, Docker
 
- - Deliver technical training to engineering students and working professionals through instructor-led and hands-on sessions.
- - Conduct training on Python, SQL, Pandas, NumPy, and PySpark, with a focus on practical programming and data engineering concepts.
- - Design and deliver real-world coding exercises, problem-solving sessions, and project-based assignments to strengthen participants’
-technical skills.
- - Train learners in Python programming, data manipulation, SQL querying, data analysis, and distributed data processing using
-PySpark.
- - Provide guidance on coding practices, debugging, performance optimization, and practical implementation of data-related solutions.
- - Customize training content based on learners' academic requirements, professional roles, and interview/job-oriented skill development.
- - Mentor participants through hands-on projects and help them apply technical concepts to real-world data engineering and analytics use
-cases.
+• Deliver technical training to engineering students and working professionals through instructor-led and hands-on sessions.
+• Developed an end-to-end hybrid cloud data engineering pipeline using Python, AWS S3, Snowflake and dbt.
+• Implemented a Medallion Architecture with Bronze, Silver and Gold data layers.
+• Developed PySpark ETL jobs to cleanse, validate and transform raw datasets into optimised Parquet files.
+• Integrated AWS S3 with Snowflake using external stages, storage integrations and COPY INTO.
+• Built modular dbt models, incremental transformations, snapshots and data quality tests.
+• Automated end-to-end pipeline execution using Apache Airflow DAGs, including task dependencies, retries and failure handling.
+• Developed business-ready analytical data marts and Power BI dashboards.
+• Implemented monitoring, logging and pipeline validation to improve data reliability.
+
 
 ### 2. Enterprise Metadata Analytics Integration Platform
 #### Senior Software Engineer | Expleo Solutions Limited, Pune (wfh), India., | July 2023 – June 2025 | Dataiku, Python, SQL, Azure Boards
