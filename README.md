@@ -1,15 +1,17 @@
 # Hi there! 👋 I'm Dataiku Analytical Engineer
 
-### Dataiku Engineer | Python | SQL | Snowflake | dbt | PySpark
+### Dataiku Data Engineer | Python | SQL | Snowflake | dbt | PySpark
 
 
 Welcome to my GitHub profile!
 
-I am a Senior Software Engineer on Data professional with **4.2+ years of IT experience**, specializing in Python, SQL, PySpark, Dataiku DSS, data integration, ETL/ELT pipelines, data transformation, validation, and migration.
+Results-driven **Dataiku Data Engineer** with **4.2+ years of IT experience** specializing in **Python, SQL, PySpark, Snowflake, DBT, AWS S3**, data integration, ETL/ELT, data transformation, validation, and migration. Hands-on experience with **Dataiku DSS**, Pandas, PySpark with experience building and optimizing data processing workflows. 
 
-I enjoy building data processing workflows, optimizing SQL queries, developing data pipelines, and transforming raw datasets into reliable, analytics-ready data.
+Strong proficiency in SQL joins, aggregations, window functions, CTEs, and subqueries, along with PySpark based data transformations and distributed data processing. 
 
-Currently expanding my expertise in modern cloud data engineering with **Snowflake, dbt, and Microsoft Fabric**.
+Experienced in designing the data layers of **Bronze, Silver, Gold**, developing end-to-end data pipelines, and preparing curated datasets for analytics and reporting. Experienced in building **Power BI dashboards** and translating processed data into actionable insights. 
+
+Also **Certified on Dataiku (Core & Advanced)**.
 
 ---
 
