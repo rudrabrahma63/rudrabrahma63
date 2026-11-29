@@ -87,15 +87,15 @@ Currently expanding my expertise in modern cloud data engineering with **Snowfla
 ### 1. End-to-End Hybrid Cloud Data Analytical Engineering (S3, Snowflake, dbt, Airflow)
 #### Senior Software Engineer | Self Employee | July 2025 - Working | Snowflake, DBT, AWS S3, PySpark, Airflow, Docker
 
-• Deliver technical training to engineering students and working professionals through instructor-led and hands-on sessions.
-• Developed an end-to-end hybrid cloud data engineering pipeline using Python, AWS S3, Snowflake and dbt.
-• Implemented a Medallion Architecture with Bronze, Silver and Gold data layers.
-• Developed PySpark ETL jobs to cleanse, validate and transform raw datasets into optimised Parquet files.
-• Integrated AWS S3 with Snowflake using external stages, storage integrations and COPY INTO.
-• Built modular dbt models, incremental transformations, snapshots and data quality tests.
-• Automated end-to-end pipeline execution using Apache Airflow DAGs, including task dependencies, retries and failure handling.
-• Developed business-ready analytical data marts and Power BI dashboards.
-• Implemented monitoring, logging and pipeline validation to improve data reliability.
+ - Deliver technical training to engineering students and working professionals through instructor-led and hands-on sessions.
+ - Developed an end-to-end hybrid cloud data engineering pipeline using Python, AWS S3, Snowflake and dbt.
+ - Implemented a Medallion Architecture with Bronze, Silver and Gold data layers.
+ - Developed PySpark ETL jobs to cleanse, validate and transform raw datasets into optimised Parquet files.
+ - Integrated AWS S3 with Snowflake using external stages, storage integrations and COPY INTO.
+ - Built modular dbt models, incremental transformations, snapshots and data quality tests.
+ - Automated end-to-end pipeline execution using Apache Airflow DAGs, including task dependencies, retries and failure handling.
+ - Developed business-ready analytical data marts and Power BI dashboards.
+ - Implemented monitoring, logging and pipeline validation to improve data reliability.
 
 
 ### 2. Enterprise Metadata Analytics Integration Platform
