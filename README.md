@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Data Analytical Engineer
+# Hi there! 👋 I'm Dataiku Analytical Engineer
 
 ### Dataiku Data Engineer | Python | SQL | Snowflake | dbt | PySpark
 
@@ -86,8 +86,8 @@ Also **Certified on Dataiku (Core & Advanced)**.
 
 ## 🚀 Projects
 
-### 1. End-to-End Hybrid Cloud Data Analytical Engineering (S3, Snowflake, dbt, Airflow)
-#### Senior Software Engineer | Self Employee | July 2025 - Working | Snowflake, DBT, AWS S3, PySpark, Airflow, Docker
+### 1. End-to-End Hybrid Cloud Data Analytical Engineering (S3, Snowflake, dbt)
+#### Self Employee | July 2025 - Working | Snowflake, DBT, AWS S3, PySpark
 
  - Deliver technical training to engineering students and working professionals through instructor-led and hands-on sessions.
  - Developed an end-to-end hybrid cloud data engineering pipeline using Python, AWS S3, Snowflake and dbt.
